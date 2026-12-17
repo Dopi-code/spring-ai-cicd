@@ -7,7 +7,7 @@ pipeline {
         disableConcurrentBuilds()
     }
     environment {
-        IMAGE = "doyoung/springboot-ai:${BUILD_NUMBER}"
+        IMAGE = "doridopi/springboot-ai:${BUILD_NUMBER}"
     }
     stages {
         stage('Build Docker Image') {
